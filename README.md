@@ -27,6 +27,5 @@ Built as part of the open tooling suite by **Taylor Amarel** / **Teleion Labs**:
 - **Hosted Multi-Agent Org-Brain:** [teleionlabs.com](https://teleionlabs.com)
 - **Public Benchmarks & Portfolio:** [benchmarks.teleionlabs.com/portfolio/](https://benchmarks.teleionlabs.com/portfolio/)
 - **AI Prompting & Workflows Newsletter:** [luxeprompting.com](https://luxeprompting.com)
-- **Company & Market Research Briefings:** [lotsofcompanies.com](https://lotsofcompanies.com)
 
 Licensed under the [MIT License](LICENSE).
