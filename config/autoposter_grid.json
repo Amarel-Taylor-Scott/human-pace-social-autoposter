@@ -1,0 +1,24 @@
+{
+  "schema_id": "teleion.oss.human_pace_autoposter_grid.v1",
+  "safety": {
+    "approval_required_default": true,
+    "require_link_free_main_post_channels": [
+      "facebook_group"
+    ],
+    "max_posts_per_account_per_day": 5,
+    "min_seconds_between_posts": 1800,
+    "max_retry_attempts": 3,
+    "forbidden_terms": [
+      "sin censura",
+      "guaranteed money",
+      "click here now"
+    ]
+  },
+  "channels": [
+    "facebook_group",
+    "facebook_page",
+    "bluesky",
+    "pinterest",
+    "youtube_shorts"
+  ]
+}
